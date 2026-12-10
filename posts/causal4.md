@@ -1,6 +1,6 @@
 ---
 title: Causality 4 - Confounding, the Back-door and the Front-door
-published_date: 2026-05-29 12:00:00 +0000
+published_date: 2026-06-29 12:00:00 +0000
 tags:
   - causality
   - probability-theory

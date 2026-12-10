@@ -1,6 +1,6 @@
 ---
 title: Causality 2 - Structural Causal Models and d-separation
-published_date: 2026-03-10 12:22:14 +0000
+published_date: 2026-04-13 12:22:14 +0000
 tags:
   - causality
   - probability-theory
